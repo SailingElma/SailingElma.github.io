@@ -226,8 +226,8 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/SailingElma/SailingElma.github.io
+        NoForeignLand: https://www.noforeignland.com/map/boat/6755394716186934/journey
     layout:
       position: footer
       priority: 50
