@@ -13,5 +13,5 @@ Description du projet à venir !
 
 # Projet Ketos
 
-Description du projet à venir
+Le [projet ketos](https://www.astrolabe-expeditions.org/programme-de-sciences/ketos/) a pour objectif de collecter des données acoustiques et d'observation afin de faire avancer la connaissance des cétacés. 
 
